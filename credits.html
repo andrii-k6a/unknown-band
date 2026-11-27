@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -11,121 +11,63 @@
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ebe5e3">
-<!-- <link rel="canonical" href="https://[the client's domain]/"> : stays a comment until the client's domain is known -->
-<meta name="site-kind" content="other">
-<meta name="page-type" content="service">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<style>
-:root {
-  --p-bg: #ebe5e3; --p-surface: #e1dad7; --p-ink: #2b2622; --p-muted: #655c58;
-  --p-accent: #0f7d45; --p-accent-ink: #ffffff; --p-action: #0f7d45; --p-action-ink: #ffffff;
-  --p-inv-bg: #2b2622; --p-inv-surface: #36312d; --p-inv-ink: #ebe5e3; --p-inv-muted: #a29c99;
-  --p-inv-accent: #ebe5e3; --p-inv-accent-ink: #2b2622; --p-inv-action: #ebe5e3; --p-inv-action-ink: #2b2622;
-  --font-display: "Source Serif 4", Georgia, serif;
-  --font-text: "Libre Franklin", system-ui, sans-serif;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
-  --display-tracking-xl: -0.026em;
-}
-</style>
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
-<style>
-  /* picture-develops (assets/moments/_demo/in-page-service.html): the section's one photograph, on the split's right column */
-  .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
-  .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
-  @media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
-  /* inside the visuals only: the demo frame's ratio per width, the pair's ratio on a phone, the pair two-up at the tablet */
-  #music .frame { --ratio: 40%; }
-  #band .frame { --ratio: 75%; }
-  #music .frame__img { object-position: var(--mpos, 50% 50%); }
-  @media (max-width: 1023px) { #music .frame { --ratio: 64%; } }
-  @media (min-width: 640px) and (max-width: 1023px) { #band .grid > .frame { grid-column: auto / span 6; --ratio: 150%; } }
-  @media (max-width: 639px) { #music .frame { --ratio: 100%; --mpos: 72% 50%; } #band .frame { --ratio: 62%; } #book .form { gap: var(--s-3); } }
-</style>
+<meta name="theme-color" content="#0c0d0c">
+<!-- <link rel="canonical" href="https://[the client's domain]/credits.html"> : stays a comment until the client's domain is known -->
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(d){d.classList.add('js');setTimeout(function(){if(!d.classList.contains('js-ready'))d.classList.remove('js')},4000)})(document.documentElement)</script>
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<!-- type: service
-     deal: hero split, nav nav-centre, close close-photo, footer footer-dark (footer-visit dealt first, dropped: the band has no street, hours or door), rhythm dark-band (#live),
-           buttons tonal, mark wordmark, grounds none (kind other), effect none, scene none
-     palette rose-grey-green, pairing source-serif (red-hat, the first, failed hero-lines in layout/check.mjs: its 45-character stress h1 took 4 lines at 1440), radius soft
-     moments: picture-develops in #live (one photograph that comes up like a print; once, in its own section) -->
 
-<header class="nav nav--centre">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="index.html#top">Skip to content</a>
-    <a class="nav__logo" href="index.html#top">unknown band</a>
-    <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="index.html#music">Music</a></div>
-      <div class="nav__item"><a class="nav__link" href="index.html#live">Live</a></div>
-      <div class="nav__item"><a class="nav__link" href="index.html#band">Band</a></div>
+<header class="bar on-film">
+  <div class="bar__in">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="bar__logo" href="index.html#top">unknown band</a>
+    <nav class="bar__nav" aria-label="Main">
+      <a href="index.html#music">Music</a>
+      <a href="index.html#live">Live</a>
+      <a href="index.html#band">Band</a>
     </nav>
-    <div class="nav__actions">
-      <a class="btn btn--primary" href="index.html#book">Book the band</a>
-    </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
+    <a class="btn btn--go btn--sm" href="index.html#book">Book the band</a>
   </div>
 </header>
 
-<main id="top">
-  <p><a class="link" href="index.html">unknown band</a></p>
-  <section class="credits-list" id="credits" aria-labelledby="credits-h">
-    <h1 id="credits-h">Photograph credits</h1>
-    <ul>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Audio_cables.jpg">Juliana Bastos Marques</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, adapted</li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Concert_crowd_(Unsplash).jpg">Hannah Rodrigo hannahrodrigo</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Guitar_and_amplifier.jpg">Markus Spiske</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, adapted</li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Short_Brothers_Tunnels_-_Brick_lined_tunnel_annex_for_storage.jpg">Nick /</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Guitar_pedals_on_stage.jpg">Nenad Stojkovic</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, adapted</li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Beat_(2009-10-02_by_Ian_T._McFarland).jpg">Ian T. McFarland from Los Angeles, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
-    </ul>
-  </section>
+<main id="top" class="credits on-paper">
+  <div class="wrap">
+    <p class="credits__back"><a class="link" href="index.html">unknown band</a></p>
+    <section id="credits" aria-labelledby="credits-h">
+      <h1 id="credits-h">Photograph credits</h1>
+      <ul class="credits__list">
+        <li><a href="https://commons.wikimedia.org/wiki/File:Audio_cables.jpg">Juliana Bastos Marques</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, adapted</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Concert_crowd_(Unsplash).jpg">Hannah Rodrigo hannahrodrigo</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Guitar_and_amplifier.jpg">Markus Spiske</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, adapted</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Short_Brothers_Tunnels_-_Brick_lined_tunnel_annex_for_storage.jpg">Nick /</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Guitar_pedals_on_stage.jpg">Nenad Stojkovic</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, adapted</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Beat_(2009-10-02_by_Ian_T._McFarland).jpg">Ian T. McFarland from Los Angeles, USA</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      </ul>
+    </section>
+  </div>
 </main>
 
-<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--photo">
-      <div class="section-head--split">
-        <div><h2 id="close-h">Book the band for your room</h2><p class="t-lead">A date, a room and an email address is enough.</p></div>
-        <a class="btn btn--primary" href="index.html#book">Book the band</a>
-      </div>
-      <div class="close__media"><img src="assets/img/photo-f138533771-1280x360.jpg" width="1280" height="360" alt="A performer's boots on a wooden stage floor among black guitar cables" style="--pos: 50% 30%" loading="lazy" decoding="async" data-source="stand-in" data-subject="a stage floor with cables"></div>
-    </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-6 stack-4">
-          <a class="footer__mark" href="index.html#top">unknown band</a>
-          <p class="footer__lede">Underground rock from Kyiv, Ukraine.</p>
+<footer class="foot" id="contact">
+  <div class="foot__links on-film">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div class="foot__id">
+          <a class="foot__mark" href="index.html#top">unknown band</a>
+          <p>Underground rock from Kyiv, Ukraine.</p>
         </div>
-        <div class="span-3 start-7 footer__col"><h3>The band</h3><ul><li><a href="index.html#music">Music</a></li><li><a href="index.html#live">Live</a></li><li><a href="index.html#band">Band</a></li></ul></div>
-        <div class="span-3 footer__col"><h3>Write to the band</h3><ul><li><a href="mailto:demo@unknown-band.example?subject=Demo">Email for the demo</a></li><li><a href="mailto:gigs@unknown-band.example?subject=Gig%20news">Email for gig news</a></li></ul></div>
+        <div class="foot__col"><h3>The band</h3><ul><li><a href="index.html#music">Music</a></li><li><a href="index.html#live">Live</a></li><li><a href="index.html#band">Band</a></li></ul></div>
+        <div class="foot__col"><h3>Write to the band</h3><ul><li><a href="mailto:demo@unknown-band.example?subject=Demo">Email for the demo</a></li><li><a href="mailto:gigs@unknown-band.example?subject=Gig%20news">Email for gig news</a></li></ul></div>
       </div>
-      <div class="footer__legal">
+      <div class="foot__legal">
         <span>&copy; 2026 unknown band</span>
-        <div class="socials"></div>
-        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+        <a href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>
 </footer>
 
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
 </body>
 </html>
